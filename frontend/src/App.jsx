@@ -2,8 +2,7 @@
 import { useState } from "react";
 import "./App.css";
 
-const API_URL = "http://127.0.0.1:5050";
-
+const API_URL = "https://promptcraft-ai-djpq.onrender.com";
 function App() {
   const [prompt, setPrompt] = useState("");
   const [image, setImage] = useState("");
