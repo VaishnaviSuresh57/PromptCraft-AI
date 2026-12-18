@@ -1,16 +1,104 @@
-# React + Vite
+# PromptCraft AI 🎨
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Transform your ideas into stunning AI-generated images.**
 
-Currently, two official plugins are available:
+PromptCraft AI is an AI-powered text-to-image generation web application that converts simple text prompts into images. It also uses AI-powered prompt enhancement to help users create more descriptive and detailed prompts.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Live Demo
 
-## React Compiler
+[Try PromptCraft AI](https://prompt-craft-ai-opal.vercel.app/)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+- **Text-to-Image Generation:** Generate images from text descriptions.
+- **AI Prompt Enhancement:** Improve simple prompts using Gemini AI.
+- **Image Preview:** View generated images directly in the application.
+- **Download Images:** Download generated images.
+- **Responsive UI:** Clean interface for desktop and mobile devices.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+| Category | Technologies |
+|---|---|
+| Frontend | React, Vite, CSS |
+| Backend | Python, Flask |
+| Image Generation | Cloudflare Workers AI – FLUX.1 Schnell |
+| Prompt Enhancement | Google Gemini API |
+| Deployment | Vercel, Render |
+
+## 🏗️ Project Architecture
+
+- **Frontend:** React application deployed on Vercel.
+- **Backend:** Flask REST API deployed on Render.
+- **Image Generation:** Cloudflare Workers AI.
+- **Prompt Enhancement:** Gemini API.
+
+## 💻 Run Locally
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/VaishnaviSuresh57/PromptCraft-AI.git
+cd PromptCraft-AI
+```
+
+### 2. Backend Setup
+
+```bash
+cd backend
+python -m venv venv
+```
+
+Activate the virtual environment:
+
+**Windows:**
+```powershell
+.\venv\Scripts\Activate
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Create a `.env` file inside the backend folder and configure your API credentials:
+
+```env
+GEMINI_API_KEY=your_gemini_api_key
+CLOUDFLARE_ACCOUNT_ID=your_cloudflare_account_id
+CLOUDFLARE_API_TOKEN=your_cloudflare_api_token
+```
+
+Start the backend:
+
+```bash
+python app.py
+```
+
+### 3. Frontend Setup
+
+Open another terminal:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Open the local URL displayed by Vite in your browser.
+
+## 🔐 Environment Variables
+
+Keep API credentials private. Never upload `.env` files or expose API keys in frontend code or GitHub.
+
+## 👩‍💻 Author
+
+**Vaishnavi Suresh**
+
+- GitHub: [VaishnaviSuresh57](https://github.com/VaishnaviSuresh57)
+- Project Repository: [PromptCraft AI](https://github.com/VaishnaviSuresh57/PromptCraft-AI)
+
+---
+
+*Built with React, Flask and Generative AI.*
